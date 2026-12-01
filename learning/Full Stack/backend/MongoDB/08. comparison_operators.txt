@@ -1,0 +1,7 @@
+Comparison Operators
+$eq, $ne, $gt, $gte, $lt, $lte, $in, $nin
+
+we can use these Operators while finding, updating, and deleting the field.
+
+example:
+db.students.find({age: {$ne: 20}}).sort({age: -1})

@@ -18,6 +18,8 @@ or
 
 db.collection_name.find({field: value}).projection({field1:1, field2:1, field3: 0})
 
+inside projection we can use only 1 for inclusion and 0 for exlusion but if we are not going to show the object_id then we need to use 0 but except object_id we can't combine both 1 and 0 in other fields.
+
 
 
 
@@ -29,7 +31,14 @@ db.collection_name.find().sort({field: 1})
 
 
 
-db.collection_name.find().count()
+db.collection_name.find().count() (depricated)
+instead of using count() use the following properties,
+
+db.students.estimatedDocumentCount()
+
+// count students whose age is greater than 22
+db.students.countDocuments({ age: { $gt: 22 } })
+
 
 
 
@@ -38,4 +47,4 @@ db.collection_name.find().limit(3)
 
 
 
-db.collection_name.find().skip()
+db.collection_name.find().limit(2).skip(2)

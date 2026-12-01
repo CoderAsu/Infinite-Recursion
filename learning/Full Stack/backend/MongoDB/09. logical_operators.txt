@@ -1,0 +1,12 @@
+Logical Operators
+
+$and -> returns documents where both queries match, 
+
+$or -> returns documents where either query matches, 
+
+$nor -> returns documents where both queries fail to match, 
+
+$not -> returns documents where the query does not match
+
+
+db.students.find({$and: [{"age": {$gt: 20}}, {age: {$lt: 25}}]})

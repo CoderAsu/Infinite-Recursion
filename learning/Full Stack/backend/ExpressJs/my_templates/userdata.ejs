@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= title %></title>
+</head>
+<body>
+    <h1><%= message %></h1>
+
+    <table border="1px" style="border-collapse: collapse; margin-left: 20px; width: 300px;">
+        <tr>
+            <th>Id</th>
+            <th>Name</th>
+            <th>Work</th>
+        </tr>
+        <% players.forEach(player => { %>
+            <tr>
+                <td><%= player.id %></td>
+                <td><%= player.name %></td>
+                <td><%= player.work %></td>
+            </tr>
+        <% }) %>
+    </table>
+</body>
+</html>

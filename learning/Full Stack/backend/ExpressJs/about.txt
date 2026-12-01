@@ -1,0 +1,38 @@
+Express.js is a web framework built on top of Node.js that makes backend development easier.
+
+Before Express, you had to use Node.js's built-in http module to handle HTTP requests and responses.
+
+
+
+
+
+Express provides:
+1. Routing
+2. Middleware
+3. HTTP request handling
+4. HTTP response handling
+5. REST API development
+6. Error handling
+7. Integration with databases
+8. Authentication and authorization through supporting libraries and middleware
+
+
+
+
+
+
+
+
+HTTP Methods
+
+HTTP methods define what operation the client wants to perform on the server.
+
+Suppose you are developing an Employee Management System.
+
+You might have the following operations:
+HTTP method	        Purpose	            Example
+GET	Retrieve data	Get all employees
+POST	Create data	Add an employee
+PUT	Replace existing data	Update employee
+PATCH	Partially update data	Update employee email
+DELETE	Delete data	Remove an employee
