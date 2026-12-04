@@ -30,9 +30,129 @@ HTTP methods define what operation the client wants to perform on the server.
 Suppose you are developing an Employee Management System.
 
 You might have the following operations:
-HTTP method	        Purpose	            Example
-GET	Retrieve data	Get all employees
-POST	Create data	Add an employee
-PUT	Replace existing data	Update employee
-PATCH	Partially update data	Update employee email
-DELETE	Delete data	Remove an employee
+HTTP method	        Purpose	                Example
+GET	                Retrieve data	        Get all employees
+POST	            Create data	            Add an employee
+PUT	                Replace existing data	Update employee
+PATCH	            Partially update data	Update employee email
+DELETE	            Delete data	            Remove an employee
+
+
+
+
+
+
+
+Routing 
+
+Routing means defining how your application responds to different URLs and HTTP methods.
+
+There are two important concepts here:
+1. Ports: Where your server listens for incoming requests.
+2. Routers: How you organize and manage different URL routes in Express.js.
+
+
+How many ports are available?
+TCP and UDP can have a 16-bit port-number space.
+
+2^16 = 65536
+port range : 0 - 65536
+
+There are three officially defined port ranges:
+Range	    Category	            Purpose
+0–1023	    Well-known ports	    Common standard services
+1024–49151	Registered ports	    Registered application services
+49152–65535	Dynamic/private ports	Temporary client connections
+
+
+
+
+
+
+
+
+
+
+
+Understanding Request and Response Objects
+
+This is one of the most important topics in Express.
+Every route handler generally receives two important objects:
+
+-> req = Request Object
+-> res = Response Object
+
+The request object contains information sent by the client.
+
+The response object helps you send information back to the client.
+
+
+
+Methods of Response Objects:
+
+res.send();
+res.json();
+res.jsonp();
+res.redirect();
+res.render();
+res.download();
+res.sendfile();
+res.end();
+res.status();
+res.sendStatus();
+res.headerStatus();
+res.set();
+res.get();
+
+
+
+
+
+Properties of Request Objects:
+
+req.query
+req.params
+req.body
+req.cookies
+
+req.hostname
+req.ip
+req.ips
+req.method
+req.originalUrl
+req.path
+req.protocol
+req.secure
+req.route
+
+
+Methods of Request Objects:
+
+req.accepts
+req.get
+req.is
+req.range
+
+
+
+
+
+
+HTTPS status codes
+
+Status	Meaning                 Usage
+200	    OK	                    Successful GET request
+201	    Created	                Successfully created resource
+204	    No Content	            Successful operation without response body
+400	    Bad Request	            Invalid request data
+401	    Unauthorized	        Authentication required or invalid
+403	    Forbidden	            Insufficient permission
+404	    Not Found	            Resource doesn't exist
+409	    Conflict	            Resource conflict
+422	    Unprocessable Content	Semantically invalid input
+429	    Too Many Requests	    Rate limit exceeded
+500	    Internal Server Error	Unexpected server error
+503	    Service Unavailable	    Server temporarily unavailable
+
+
+

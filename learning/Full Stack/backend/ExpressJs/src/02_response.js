@@ -44,9 +44,8 @@ app.get('/obj3', (req, res) => {
 })
 
 app.get('/home', (req, res) => {
-    res.redirect("/");
+    res.redirect(301,"/obj3");
 })
-
 
 
 
